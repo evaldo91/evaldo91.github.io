@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="ForumHub — API REST de fórum com Spring Boot, JWT e MySQL">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1c1d1b"/>
+      <stop offset="1" stop-color="#161a16"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect x="40" y="34" width="1200" height="652" rx="18" fill="#22251f" stroke="#363b32" stroke-width="2"/>
+  <circle cx="76" cy="68" r="7" fill="#e88a6a"/>
+  <circle cx="100" cy="68" r="7" fill="#f0b56b"/>
+  <circle cx="124" cy="68" r="7" fill="#8fd3a8"/>
+  <text x="640" y="75" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="21" fill="#9aa394">ForumHub — API REST</text>
+  <line x1="40" y1="100" x2="1240" y2="100" stroke="#363b32" stroke-width="2"/>
+
+  <text x="84" y="156" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="23" fill="#8fd3a8">POST <tspan fill="#e9e4d8">/topicos</tspan>  HTTP/1.1</text>
+  <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="20" fill="#9aa394">
+    <text x="84" y="192">Authorization: Bearer eyJhbGciOiJIUzI1NiJ9...</text>
+    <text x="84" y="222">Content-Type: application/json</text>
+  </g>
+
+  <rect x="84" y="248" width="700" height="180" rx="12" fill="#1a1e1a" stroke="#3d4439" stroke-width="2"/>
+  <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="21" fill="#d7d2c6">
+    <text x="108" y="286">{</text>
+    <text x="132" y="316"><tspan fill="#f0b56b">"titulo"</tspan>: <tspan fill="#8fd3a8">"Dúvida com Spring Security"</tspan>,</text>
+    <text x="132" y="346"><tspan fill="#f0b56b">"mensagem"</tspan>: <tspan fill="#8fd3a8">"Como liberar apenas..."</tspan>,</text>
+    <text x="132" y="376"><tspan fill="#f0b56b">"autor"</tspan>: <tspan fill="#8fd3a8">"evaldo"</tspan>,</text>
+    <text x="132" y="406"><tspan fill="#f0b56b">"curso"</tspan>: <tspan fill="#8fd3a8">"Java"</tspan></text>
+    <text x="108" y="432">}</text>
+  </g>
+
+  <path d="M 610 464 L 610 492 L 640 492" fill="none" stroke="#8fd3a8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="660" y="498" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="22" fill="#8fd3a8">201 Created</text>
+
+  <rect x="84" y="520" width="1080" height="104" rx="12" fill="#1e2a22" stroke="#3f6a4f" stroke-width="2"/>
+  <text x="108" y="558" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="19" fill="#8fd3a8" letter-spacing="1.5">RESPOSTA · 201 Created</text>
+  <text x="108" y="598" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="21" fill="#f4efe5">{ "id": 42, "titulo": "Dúvida com Spring Security", "status": "NAO_RESOLVIDO" }</text>
+
+  <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="19">
+    <rect x="84" y="640" width="120" height="38" rx="19" fill="#2a3329" stroke="#4d6b52"/>
+    <text x="144" y="665" text-anchor="middle" fill="#8fd3a8">Java 17</text>
+    <rect x="218" y="640" width="176" height="38" rx="19" fill="#2a3329" stroke="#4d6b52"/>
+    <text x="306" y="665" text-anchor="middle" fill="#8fd3a8">Spring Boot</text>
+    <rect x="408" y="640" width="120" height="38" rx="19" fill="#33301f" stroke="#7a6832"/>
+    <text x="468" y="665" text-anchor="middle" fill="#f0b56b">JWT</text>
+    <rect x="542" y="640" width="140" height="38" rx="19" fill="#33301f" stroke="#7a6832"/>
+    <text x="612" y="665" text-anchor="middle" fill="#f0b56b">MySQL</text>
+    <rect x="696" y="640" width="140" height="38" rx="19" fill="#33261f" stroke="#7a4a35"/>
+    <text x="766" y="665" text-anchor="middle" fill="#e8a58c">Docker</text>
+    <rect x="850" y="640" width="150" height="38" rx="19" fill="#33261f" stroke="#7a4a35"/>
+    <text x="925" y="665" text-anchor="middle" fill="#e8a58c">Flyway</text>
+  </g>
+</svg>

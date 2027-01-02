@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Screenmatch — modelos de filmes e séries em Java com orientação a objetos">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1c1d1b"/>
+      <stop offset="1" stop-color="#161a16"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#7f8a7c"/>
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect x="40" y="34" width="1200" height="652" rx="18" fill="#22251f" stroke="#363b32" stroke-width="2"/>
+  <circle cx="76" cy="68" r="7" fill="#e88a6a"/>
+  <circle cx="100" cy="68" r="7" fill="#f0b56b"/>
+  <circle cx="124" cy="68" r="7" fill="#8fd3a8"/>
+  <text x="640" y="75" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="21" fill="#9aa394">Screenmatch — Java OO</text>
+  <line x1="40" y1="100" x2="1240" y2="100" stroke="#363b32" stroke-width="2"/>
+
+  <text x="84" y="156" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="30" font-weight="700" fill="#f4efe5">Screenmatch <tspan fill="#f0b56b">·</tspan> <tspan fill="#8fd3a8">Filmes &amp; Séries</tspan></text>
+
+  <g font-family="ui-monospace, Menlo, Consolas, monospace">
+    <rect x="500" y="188" width="250" height="72" rx="12" fill="#1e2a22" stroke="#4d6b52" stroke-width="2"/>
+    <text x="625" y="218" text-anchor="middle" font-size="22" fill="#8fd3a8">Titulo</text>
+    <text x="625" y="244" text-anchor="middle" font-size="16" fill="#9aa394">nome · ano · duração</text>
+
+    <rect x="260" y="316" width="230" height="72" rx="12" fill="#1a1e1a" stroke="#7a6832" stroke-width="2"/>
+    <text x="375" y="346" text-anchor="middle" font-size="22" fill="#f0b56b">Filme</text>
+    <text x="375" y="372" text-anchor="middle" font-size="16" fill="#9aa394">calcula tempo</text>
+
+    <rect x="760" y="316" width="230" height="72" rx="12" fill="#1a1e1a" stroke="#7a4a35" stroke-width="2"/>
+    <text x="875" y="346" text-anchor="middle" font-size="22" fill="#e88a6a">Serie</text>
+    <text x="875" y="372" text-anchor="middle" font-size="16" fill="#9aa394">temporadas · episódios</text>
+
+    <rect x="760" y="444" width="230" height="72" rx="12" fill="#1a1e1a" stroke="#3d4439" stroke-width="2"/>
+    <text x="875" y="474" text-anchor="middle" font-size="22" fill="#d7d2c6">Episodio</text>
+    <text x="875" y="500" text-anchor="middle" font-size="16" fill="#9aa394">número · série</text>
+
+    <line x1="525" y1="260" x2="400" y2="314" stroke="#7f8a7c" stroke-width="2" marker-end="url(#arrow)"/>
+    <line x1="725" y1="260" x2="850" y2="314" stroke="#7f8a7c" stroke-width="2" marker-end="url(#arrow)"/>
+    <line x1="875" y1="388" x2="875" y2="442" stroke="#7f8a7c" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <rect x="84" y="316" width="140" height="72" rx="12" fill="#2a3329" stroke="#4d6b52" stroke-width="2"/>
+    <text x="154" y="346" text-anchor="middle" font-size="18" fill="#8fd3a8">Calculadora</text>
+    <text x="154" y="372" text-anchor="middle" font-size="18" fill="#8fd3a8">de Tempo</text>
+
+    <rect x="260" y="444" width="230" height="72" rx="12" fill="#2a3329" stroke="#4d6b52" stroke-width="2"/>
+    <text x="375" y="474" text-anchor="middle" font-size="21" fill="#8fd3a8">Filtro de</text>
+    <text x="375" y="500" text-anchor="middle" font-size="21" fill="#8fd3a8">Recomendação</text>
+  </g>
+
+  <rect x="84" y="560" width="1080" height="88" rx="12" fill="#1a1e1a" stroke="#3d4439" stroke-width="2"/>
+  <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="19">
+    <text x="108" y="596" fill="#9aa394">★ 8.5</text>
+    <text x="186" y="596" fill="#f0b56b">→ Recomendado!</text>
+    <text x="430" y="596" fill="#9aa394">★ 6.0</text>
+    <text x="508" y="596" fill="#d7d2c6">→ Vale a pena assistir</text>
+    <text x="790" y="596" fill="#9aa394">★ 4.2</text>
+    <text x="868" y="596" fill="#e88a6a">→ Sem destaque</text>
+    <text x="108" y="630" fill="#6f7a6d">classificavel().avaliar(nota)  ·  modelo orientado a objetos em Java</text>
+  </g>
+</svg>

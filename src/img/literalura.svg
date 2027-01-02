@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="LiterAlura — catálogo de livros em Java consumindo a API Gutendex">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1c1d1b"/>
+      <stop offset="1" stop-color="#161a16"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect x="40" y="34" width="1200" height="652" rx="18" fill="#22251f" stroke="#363b32" stroke-width="2"/>
+  <circle cx="76" cy="68" r="7" fill="#e88a6a"/>
+  <circle cx="100" cy="68" r="7" fill="#f0b56b"/>
+  <circle cx="124" cy="68" r="7" fill="#8fd3a8"/>
+  <text x="640" y="75" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="21" fill="#9aa394">LiterAlura — Catálogo de Livros</text>
+  <line x1="40" y1="100" x2="1240" y2="100" stroke="#363b32" stroke-width="2"/>
+
+  <text x="82" y="150" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="22" fill="#8fd3a8">evaldo@pop-os:~/literAlura$</text>
+  <text x="466" y="150" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="22" fill="#e9e4d8">java -jar literalura.jar</text>
+
+  <text x="82" y="206" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="23" font-weight="700" fill="#f0b56b">=== LiterAlura ===</text>
+  <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="22" fill="#d7d2c6">
+    <text x="82" y="252">1 - Buscar livro por título</text>
+    <text x="82" y="292">2 - Listar livros registrados</text>
+    <text x="82" y="332">3 - Listar autores registrados</text>
+    <text x="82" y="372">4 - Listar autores vivos em determinado ano</text>
+    <text x="82" y="412">5 - Listar livros por idioma</text>
+    <text x="82" y="452">0 - Sair</text>
+    <text x="82" y="512" fill="#8fd3a8">Digite uma opção: <tspan fill="#e9e4d8">1</tspan></text>
+    <text x="82" y="562" fill="#9aa394">Buscando na API Gutendex...</text>
+  </g>
+
+  <rect x="690" y="178" width="500" height="404" rx="14" fill="#1a1e1a" stroke="#3d4439" stroke-width="2"/>
+  <text x="720" y="220" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="18" fill="#8fd3a8" letter-spacing="2">LIVRO ENCONTRADO</text>
+  <line x1="720" y1="238" x2="1160" y2="238" stroke="#3d4439" stroke-width="1.5"/>
+  <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="22">
+    <text x="720" y="284" fill="#9aa394">Título</text>
+    <text x="720" y="314" fill="#f4efe5" font-size="25" font-weight="700">Dom Casmurro</text>
+    <text x="720" y="366" fill="#9aa394">Autor</text>
+    <text x="720" y="396" fill="#f4efe5">Machado de Assis</text>
+    <text x="720" y="448" fill="#9aa394">Idioma</text>
+    <text x="720" y="478" fill="#f0b56b">Português (PT)</text>
+    <text x="720" y="530" fill="#9aa394">Downloads</text>
+    <text x="720" y="560" fill="#e88a6a">12.480</text>
+  </g>
+
+  <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="19">
+    <rect x="82" y="606" width="196" height="42" rx="21" fill="#2a3329" stroke="#4d6b52"/>
+    <text x="180" y="633" text-anchor="middle" fill="#8fd3a8">Java 17</text>
+    <rect x="292" y="606" width="150" height="42" rx="21" fill="#2a3329" stroke="#4d6b52"/>
+    <text x="367" y="633" text-anchor="middle" fill="#8fd3a8">Spring Boot</text>
+    <rect x="456" y="606" width="212" height="42" rx="21" fill="#33301f" stroke="#7a6832"/>
+    <text x="562" y="633" text-anchor="middle" fill="#f0b56b">PostgreSQL · JPA</text>
+    <rect x="682" y="606" width="212" height="42" rx="21" fill="#33261f" stroke="#7a4a35"/>
+    <text x="788" y="633" text-anchor="middle" fill="#e8a58c">API Gutendex</text>
+  </g>
+</svg>

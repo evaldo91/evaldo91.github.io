@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Phonebox — transforma um Android antigo em painel de mesa e controle por toque para o PC">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1c1d1b"/>
+      <stop offset="1" stop-color="#161a16"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22342a"/>
+      <stop offset="1" stop-color="#18251e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect x="40" y="34" width="1200" height="652" rx="18" fill="#22251f" stroke="#363b32" stroke-width="2"/>
+  <circle cx="76" cy="68" r="7" fill="#e88a6a"/>
+  <circle cx="100" cy="68" r="7" fill="#f0b56b"/>
+  <circle cx="124" cy="68" r="7" fill="#8fd3a8"/>
+  <text x="640" y="75" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="21" fill="#9aa394">Phonebox — Painel &amp; Controle por Toque</text>
+  <line x1="40" y1="100" x2="1240" y2="100" stroke="#363b32" stroke-width="2"/>
+
+  <!-- Phone frame -->
+  <rect x="110" y="132" width="330" height="520" rx="42" fill="#111412" stroke="#4a5447" stroke-width="4"/>
+  <rect x="130" y="166" width="290" height="452" rx="26" fill="url(#screen)" stroke="#33513f" stroke-width="2"/>
+  <rect x="236" y="142" width="78" height="10" rx="5" fill="#2a332c"/>
+  <text x="275" y="206" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="19" fill="#8fd3a8" letter-spacing="2">PHONEBOX</text>
+  <text x="275" y="230" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#7f8a7c">painel conectado · USB</text>
+
+  <g font-family="ui-monospace, Menlo, Consolas, monospace">
+    <rect x="150" y="250" width="118" height="96" rx="14" fill="#1b2b22" stroke="#3f6a4f" stroke-width="2"/>
+    <text x="164" y="278" font-size="15" fill="#9aa394">CPU</text>
+    <text x="164" y="316" font-size="30" fill="#8fd3a8">42%</text>
+
+    <rect x="282" y="250" width="118" height="96" rx="14" fill="#1b2b22" stroke="#3f6a4f" stroke-width="2"/>
+    <text x="296" y="278" font-size="15" fill="#9aa394">RAM</text>
+    <text x="296" y="316" font-size="30" fill="#8fd3a8">61%</text>
+
+    <rect x="150" y="362" width="250" height="100" rx="14" fill="#262a1b" stroke="#7a6832" stroke-width="2"/>
+    <text x="164" y="390" font-size="15" fill="#9aa394">MÍDIA</text>
+    <text x="164" y="422" font-size="21" fill="#f0b56b">▶ Tocando agora</text>
+    <rect x="164" y="438" width="180" height="6" rx="3" fill="#4a4930"/>
+    <rect x="164" y="438" width="96" height="6" rx="3" fill="#f0b56b"/>
+
+    <rect x="150" y="478" width="250" height="60" rx="14" fill="#2a1f1b" stroke="#7a4a35" stroke-width="2"/>
+    <text x="164" y="504" font-size="15" fill="#9aa394">CASA INTELIGENTE</text>
+    <text x="164" y="526" font-size="19" fill="#e8a58c">Luzes · Clima · Cenas</text>
+
+    <rect x="150" y="554" width="118" height="42" rx="21" fill="#2a3329" stroke="#4d6b52" stroke-width="2"/>
+    <text x="209" y="581" text-anchor="middle" font-size="15" fill="#8fd3a8">+160 widgets</text>
+    <rect x="282" y="554" width="118" height="42" rx="21" fill="#2a3329" stroke="#4d6b52" stroke-width="2"/>
+    <text x="341" y="581" text-anchor="middle" font-size="15" fill="#8fd3a8">25 idiomas</text>
+  </g>
+
+  <!-- Right side text -->
+  <text x="500" y="228" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="56" font-weight="700" fill="#f4efe5">Phone<tspan fill="#8fd3a8">box</tspan></text>
+  <text x="500" y="282" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="25" fill="#d7d2c6">Um Android antigo vira painel de mesa</text>
+  <text x="500" y="316" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="25" fill="#d7d2c6">e controle por toque para o PC.</text>
+
+  <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="21">
+    <text x="500" y="384" fill="#8fd3a8">✓</text><text x="536" y="384" fill="#d7d2c6">Estatísticas do PC, mídia e automação</text>
+    <text x="500" y="424" fill="#8fd3a8">✓</text><text x="536" y="424" fill="#d7d2c6">Conexão por USB ou Wi-Fi pareado</text>
+    <text x="500" y="464" fill="#8fd3a8">✓</text><text x="536" y="464" fill="#d7d2c6">Windows, Linux e macOS</text>
+    <text x="500" y="504" fill="#8fd3a8">✓</text><text x="536" y="504" fill="#d7d2c6">Sem root, sem conta e sem nuvem</text>
+  </g>
+
+  <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="19">
+    <rect x="500" y="560" width="150" height="42" rx="21" fill="#2a3329" stroke="#4d6b52"/>
+    <text x="575" y="587" text-anchor="middle" fill="#8fd3a8">Android</text>
+    <rect x="664" y="560" width="150" height="42" rx="21" fill="#33301f" stroke="#7a6832"/>
+    <text x="739" y="587" text-anchor="middle" fill="#f0b56b">Desktop</text>
+    <rect x="828" y="560" width="170" height="42" rx="21" fill="#33261f" stroke="#7a4a35"/>
+    <text x="913" y="587" text-anchor="middle" fill="#e8a58c">Automação</text>
+  </g>
+</svg>

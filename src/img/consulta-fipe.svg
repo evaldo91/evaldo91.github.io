@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Consulta Fipe — consulta interativa da tabela FIPE pelo terminal">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1c1d1b"/>
+      <stop offset="1" stop-color="#161a16"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect x="40" y="34" width="1200" height="652" rx="18" fill="#22251f" stroke="#363b32" stroke-width="2"/>
+  <circle cx="76" cy="68" r="7" fill="#e88a6a"/>
+  <circle cx="100" cy="68" r="7" fill="#f0b56b"/>
+  <circle cx="124" cy="68" r="7" fill="#8fd3a8"/>
+  <text x="640" y="75" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="21" fill="#9aa394">Consulta Fipe — Tabela FIPE no Terminal</text>
+  <line x1="40" y1="100" x2="1240" y2="100" stroke="#363b32" stroke-width="2"/>
+
+  <text x="82" y="150" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="22" fill="#8fd3a8">evaldo@pop-os:~/consulta-fipe$</text>
+  <text x="500" y="150" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="22" fill="#e9e4d8">java -jar consulta-fipe.jar</text>
+
+  <text x="82" y="206" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="23" font-weight="700" fill="#f0b56b">=== Consulta Tabela FIPE ===</text>
+  <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="22" fill="#d7d2c6">
+    <text x="82" y="252">1 - Carro</text>
+    <text x="82" y="292">2 - Moto</text>
+    <text x="82" y="332">3 - Caminhão</text>
+    <text x="82" y="392" fill="#8fd3a8">Digite uma opção: <tspan fill="#e9e4d8">1</tspan></text>
+    <text x="82" y="442">Digite o código da marca: <tspan fill="#e9e4d8">59</tspan></text>
+    <text x="82" y="498" fill="#9aa394">Consultando https://parallelum.com.br/fipe/api/v1/ ...</text>
+  </g>
+
+  <rect x="82" y="528" width="700" height="96" rx="12" fill="#1e2a22" stroke="#3f6a4f" stroke-width="2"/>
+  <text x="106" y="562" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="18" fill="#8fd3a8" letter-spacing="1.5">MARCA ENCONTRADA</text>
+  <text x="106" y="598" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="23" fill="#f4efe5">Código: 59  -  Nome: Honda</text>
+
+  <rect x="830" y="178" width="360" height="446" rx="14" fill="#1a1e1a" stroke="#3d4439" stroke-width="2"/>
+  <text x="856" y="220" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="18" fill="#8fd3a8" letter-spacing="2">FLUXO</text>
+  <line x1="856" y1="238" x2="1164" y2="238" stroke="#3d4439" stroke-width="1.5"/>
+  <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="21">
+    <text x="856" y="282" fill="#f0b56b">1  Tipo</text>
+    <text x="856" y="312" fill="#9aa394">   Carro · Moto · Caminhão</text>
+    <text x="856" y="360" fill="#e88a6a">2  Marca</text>
+    <text x="856" y="390" fill="#9aa394">   código + nome</text>
+    <text x="856" y="438" fill="#8fd3a8">3  Modelo</text>
+    <text x="856" y="468" fill="#9aa394">   lista ordenada</text>
+    <text x="856" y="516" fill="#f0b56b">4  Preço</text>
+    <text x="856" y="546" fill="#9aa394">   valor, combustível,</text>
+    <text x="856" y="574" fill="#9aa394">   referência e código FIPE</text>
+  </g>
+
+  <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="19">
+    <rect x="82" y="636" width="120" height="40" rx="20" fill="#2a3329" stroke="#4d6b52"/>
+    <text x="142" y="662" text-anchor="middle" fill="#8fd3a8">Java</text>
+    <rect x="218" y="636" width="120" height="40" rx="20" fill="#2a3329" stroke="#4d6b52"/>
+    <text x="278" y="662" text-anchor="middle" fill="#8fd3a8">CLI</text>
+    <rect x="354" y="636" width="170" height="40" rx="20" fill="#33301f" stroke="#7a6832"/>
+    <text x="439" y="662" text-anchor="middle" fill="#f0b56b">Jackson</text>
+    <rect x="540" y="636" width="240" height="40" rx="20" fill="#33261f" stroke="#7a4a35"/>
+    <text x="660" y="662" text-anchor="middle" fill="#e8a58c">API parallelum FIPE</text>
+  </g>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Desafios Técnicos Java — lógica, POO e estruturas de dados">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1c1d1b"/>
+      <stop offset="1" stop-color="#161a16"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect x="40" y="34" width="1200" height="652" rx="18" fill="#22251f" stroke="#363b32" stroke-width="2"/>
+  <circle cx="76" cy="68" r="7" fill="#e88a6a"/>
+  <circle cx="100" cy="68" r="7" fill="#f0b56b"/>
+  <circle cx="124" cy="68" r="7" fill="#8fd3a8"/>
+  <text x="640" y="75" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="21" fill="#9aa394">Desafios Técnicos Java</text>
+  <line x1="40" y1="100" x2="1240" y2="100" stroke="#363b32" stroke-width="2"/>
+
+  <text x="84" y="160" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="34" font-weight="700" fill="#f4efe5">Desafios Técnicos <tspan fill="#8fd3a8">Java</tspan></text>
+  <text x="84" y="200" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="21" fill="#9aa394">Lógica · Programação Orientada a Objetos · Estruturas de Dados</text>
+
+  <g font-family="ui-monospace, Menlo, Consolas, monospace">
+    <rect x="84" y="240" width="1080" height="104" rx="14" fill="#1a1e1a" stroke="#3d4439" stroke-width="2"/>
+    <rect x="84" y="240" width="10" height="104" rx="5" fill="#8fd3a8"/>
+    <text x="122" y="284" font-size="19" fill="#8fd3a8" letter-spacing="2">NÍVEL 1</text>
+    <text x="122" y="320" font-size="24" fill="#f4efe5">Lógica, condições, operadores e matemática básica</text>
+    <text x="1108" y="304" text-anchor="end" font-size="34" fill="#8fd3a8">✓</text>
+
+    <rect x="84" y="364" width="1080" height="104" rx="14" fill="#1a1e1a" stroke="#3d4439" stroke-width="2"/>
+    <rect x="84" y="364" width="10" height="104" rx="5" fill="#f0b56b"/>
+    <text x="122" y="408" font-size="19" fill="#f0b56b" letter-spacing="2">NÍVEL 2</text>
+    <text x="122" y="444" font-size="24" fill="#f4efe5">Arrays, Collections e manipulação de Strings</text>
+    <text x="1108" y="428" text-anchor="end" font-size="34" fill="#f0b56b">✓</text>
+
+    <rect x="84" y="488" width="1080" height="104" rx="14" fill="#1a1e1a" stroke="#3d4439" stroke-width="2"/>
+    <rect x="84" y="488" width="10" height="104" rx="5" fill="#e88a6a"/>
+    <text x="122" y="532" font-size="19" fill="#e88a6a" letter-spacing="2">NÍVEL 3</text>
+    <text x="122" y="568" font-size="24" fill="#f4efe5">Orientação a Objetos e estruturas de dados</text>
+    <text x="1108" y="552" text-anchor="end" font-size="34" fill="#e88a6a">✓</text>
+  </g>
+
+  <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="17">
+    <rect x="84" y="622" width="250" height="42" rx="21" fill="#2a3329" stroke="#4d6b52"/>
+    <text x="209" y="649" text-anchor="middle" fill="#8fd3a8">desafios progressivos</text>
+    <rect x="348" y="622" width="220" height="42" rx="21" fill="#33301f" stroke="#7a6832"/>
+    <text x="458" y="649" text-anchor="middle" fill="#f0b56b">1 pacote por desafio</text>
+    <rect x="582" y="622" width="270" height="42" rx="21" fill="#33261f" stroke="#7a4a35"/>
+    <text x="717" y="649" text-anchor="middle" fill="#e8a58c">prática para entrevistas</text>
+  </g>
+</svg>
